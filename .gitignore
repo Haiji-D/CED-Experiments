@@ -1,0 +1,14 @@
+/LLM/
+/exp/
+/logs/
+/_idea_discussion/
+/miniconda3/
+__pycache__/
+*.py[cod]
+*.safetensors
+*.pt
+*.pth
+*.pem
+*.key
+.env*
+.venv/
